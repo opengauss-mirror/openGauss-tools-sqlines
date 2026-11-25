@@ -1,0 +1,28 @@
+project: opengauss/openGauss-tools-sqlines
+version: '1.0'
+directories:
+# Components inherited from https://github.com/dmtolpeko/sqlines.
+# These directories also contain openGauss adaptations; existing notices are retained.
+- path: ./sqldata/
+  type: upstream
+- path: ./sqlines/
+  type: upstream
+- path: ./sqlparser/
+  type: upstream
+- path: ./sqlcommon/
+  type: upstream
+- path: ./sqldata_w/
+  type: upstream
+- path: ./sqlines-studio/
+  type: upstream
+- path: ./sqlines-studio3/
+  type: upstream
+- path: ./sqlines-w/
+  type: upstream
+- path: ./sqlines-studio-java/src/main/java/
+  type: upstream
+- path: ./sqlines-studio-java/src/test/
+  type: test
+files:
+- path: ./LICENSE
+  type: license
