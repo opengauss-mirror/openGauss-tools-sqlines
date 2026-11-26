@@ -26,3 +26,5 @@ directories:
 files:
 - path: ./LICENSE
   type: license
+- path: ./.gitcode/copyright-template.txt
+  type: copyright-template
